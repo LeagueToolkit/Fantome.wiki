@@ -9,15 +9,12 @@ All Mods should be stored in a .zip file using the following structure:
 |   |   |   |   ├── skyboxes
 |   |   |   |   |   ├── riots_sru_skybox.dds
 │   ├── WAD   
-|   |   ├── Champions
-│   |   ├── Maps
-|   |   |   ├── Shipping
-|   |   |   |   ├── Map11.wad.client
-|   |   |   |   |   ├── ASSETS
-|   |   |   |   |   |   ├── Maps
-|   |   |   |   |   |   |   ├── skyboxes
-|   |   |   |   |   |   |   |   ├── riots_sru_skybox.dds
-│   ├── __meta__
+|   |   ├── Map11.wad.client
+|   |   |   ├── ASSETS
+|   |   |   |   ├── Maps
+|   |   |   |   |   ├── skyboxes
+|   |   |   |   |   |   ├── riots_sru_skybox.dds
+│   ├── META
 |   |   |── info.json
 |   |   ├── image.png
 ```
@@ -33,11 +30,11 @@ This is used to store raw files for the mod installer. There is no special wad p
 
 ### WAD Folder
 The best way to store files in a mod archive is the same way as they are stored in the League folder.
-You follow the exact folder structure after `Game\DATA\FINAL` and instead of placing a WAD file there, you create a folder with the same name as the WAD file you want to edit. In that folder you will place the files that should belong to that WAD file.
+You create a folder with the same name as the WAD file you want to edit. In that folder you will place the files that should belong to that WAD file.
 
 ***
 
-### `__meta__` Folder
+### META Folder
 This folder is used to store metadata about the mod.
 
 ### info.json
