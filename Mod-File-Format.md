@@ -8,14 +8,15 @@ All Mods should be stored in a .zip file using the following structure:
 |   |   |   ├── Maps
 |   |   |   |   ├── skyboxes
 |   |   |   |   |   ├── riots_sru_skybox.dds
-│   ├── Champions
-│   ├── Maps
-|   |   ├── Shipping
-|   |   |   ├── Map11.wad.client
-|   |   |   |   ├── ASSETS
-|   |   |   |   |   ├── Maps
-|   |   |   |   |   |   ├── skyboxes
-|   |   |   |   |   |   |   ├── riots_sru_skybox.dds
+│   ├── WAD   
+|   |   ├── Champions
+│   |   ├── Maps
+|   |   |   ├── Shipping
+|   |   |   |   ├── Map11.wad.client
+|   |   |   |   |   ├── ASSETS
+|   |   |   |   |   |   ├── Maps
+|   |   |   |   |   |   |   ├── skyboxes
+|   |   |   |   |   |   |   |   ├── riots_sru_skybox.dds
 │   ├── __meta__
 |   |   |── info.json
 |   |   ├── image.png
@@ -27,6 +28,12 @@ All Mods should be stored in a .zip file using the following structure:
 This is used to store raw files for the mod installer. There is no special wad placement here. The software detects which WAD files it needs to edit in order to install the files. 
 
 **Do not place new files into this folder as the software won't be able to know in which WAD they belong**
+
+***
+
+### WAD Folder
+The best way to store files in a mod archive is the same way as they are stored in the League folder.
+You follow the exact folder structure after `Game\DATA\FINAL` and instead of placing a WAD file there, you create a folder with the same name as the WAD file you want to edit. In that folder you will place the files that should belong to that WAD file.
 
 ***
 
@@ -49,9 +56,3 @@ Please note that, Fantome for example, serializes and deserializes the `Version`
 
 ### image.png **(optional)**
 Image that can be displayed to identify the mod.
-
-***
-
-### Folders that follow the League structure
-The best way to store files in a mod archive is the same way as they are stored in the League folder.
-You follow the exact folder structure after `Game\DATA\FINAL` and instead of placing a WAD file there, you create a folder with the same name as the WAD file you want to edit. In that folder you will place the files that should belong to that WAD file.
