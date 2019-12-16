@@ -32,6 +32,7 @@ This is used to store raw files for the mod installer. There is no special wad p
 The best way to store files in a mod archive is the same way as they are stored in the League folder.
 You create a folder with the same name as the WAD file you want to edit. In that folder you will place the files that should belong to that WAD file.
 
+Instead of creating a folder with a WAD file name you can also just create a WAD file with that name with all the modded files in it.
 ***
 
 ### META Folder
