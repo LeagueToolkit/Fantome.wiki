@@ -26,6 +26,7 @@ This is used to store raw files for the mod installer. There is no special wad p
 
 **Do not place new files into this folder as the software won't be able to know in which WAD they belong**
 
+**Please do not use this folder when creating fresh new mods. This mod is to help port older mods to current League. You should almost always use WAD files for best performance and mod size**
 ***
 
 ### WAD Folder
