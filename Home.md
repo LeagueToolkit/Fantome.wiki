@@ -1,4 +1,6 @@
 Welcome to the Fantome wiki!
 
 ## Sections:
-* [FAQ](https://github.com/LoL-Fantome/Fantome/wiki/FAQ)
+* [Introduction](https://github.com/LoL-Fantome/Fantome/wiki/Introduction)
+* [Advanced Introduction](https://github.com/LoL-Fantome/Fantome/wiki/Advanced-Introduction)
+* [Mod File Format](https://github.com/LoL-Fantome/Fantome/wiki/Mod-File-Format)
