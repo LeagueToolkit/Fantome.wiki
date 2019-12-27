@@ -32,6 +32,6 @@ A dialog that contains the info and data for your mod will be opened.
 * WAD Location - The folder which contains the content for the WAD folder inside your mod
 * RAW Location - The folder which contains the content for the RAW folder inside your mod
 
-**You can read more about the Mod file format [here]https://github.com/LoL-Fantome/Fantome/wiki/Mod-File-Format)**
+**You can read more about the Mod file format [here](https://github.com/LoL-Fantome/Fantome/wiki/Mod-File-Format)**
 
 ![](https://github.com/LoL-Fantome/Fantome/blob/master/Images/createmoddialog.png)
