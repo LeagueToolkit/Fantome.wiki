@@ -34,6 +34,8 @@ The best way to store files in a mod archive is the same way as they are stored 
 You create a folder with the same name as the WAD file you want to edit. In that folder you will place the files that should belong to that WAD file.
 
 Instead of creating a folder with a WAD file name you can also just create a WAD file with that name with all the modded files in it.
+
+**Remember that Fantome asks you to select a WAD folder because the WAD folder in the ZIP can contain as many WAD folders or files as there are in the game**
 ***
 
 ### META Folder
