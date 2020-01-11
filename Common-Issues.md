@@ -8,9 +8,6 @@ This is because Fantome uses .NET Framework 4.8 which is supported only on the n
 
 [Download .NET Framework 4.8 Runtime](https://dotnet.microsoft.com/download/dotnet-framework/thank-you/net48-web-installer)
 
-## Garena
-For now Fantome does not support the Garena server. If you are interested in following the development for Fantome 1.0. You can do so [here](https://github.com/LoL-Fantome/Fantome/projects/2).
-
 ## Corrupted ZIP extraction
 The issue with Fantome not starting can also sometimes be linked to the extracted files being corrupted somehow. This can be fixed by just extracting Fantome from the release archive again.
 
