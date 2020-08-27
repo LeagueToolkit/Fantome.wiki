@@ -2,12 +2,8 @@ This page contains a basic and simple introduction to using Fantom.
 
 In case you want to read a more in-depth and advanced guide, you can do so [here](https://github.com/LoL-Fantome/Fantome/wiki/Advanced-Introduction)
 
-# Selecting your League folder
+# Selecting your League Game folder
 This is the first thing that's gonna show up when you launch Fantome for the first time.
-
-Fantome will try to automatically detect the folder in which you installed League by reading it from the registry.
-
-In case the path is wrong you can change it here. You can also change it later in the settings menu.
 
 ![](https://github.com/LoL-Fantome/Fantome/blob/master/Images/leaguefolderselect.png)
 
